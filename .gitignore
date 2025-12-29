@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Generated files
+output/
+input/*.xlsx
+input/*.csv
+
+# OS files
+.DS_Store
+Thumbs.db

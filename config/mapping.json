@@ -1,0 +1,66 @@
+{
+  "template_path": "templates/Result_Template.xlsx",
+  "output_dir": "output",
+  "convert_to_pdf": true,
+
+  "student_name": "C9",
+  "roll_no": "C10",
+  "class": "I9",
+  "section": "I10",
+
+  "subjects": {
+    "subject_col": "C",
+    "theory_total_col": "D",
+    "oral_total_col": "E",
+    "theory_obt_col": "F",
+    "oral_obt_col": "G",
+    "total_col": "H",
+    "start_row": 15,
+    "end_row": 23
+  },
+
+  "total_theory": "D24",
+  "total_oral": "E24",
+  "obtained_theory": "F24",
+  "obtained_oral": "G24",
+  "total_obtained": "H24",
+  "percentage": "G25",
+  "rank": "G27",
+
+  "subject_names": [
+    "Subject1",
+    "Subject2",
+    "Subject3",
+    "Subject4",
+    "Subject5",
+    "Subject6",
+    "Subject7",
+    "Subject8",
+    "Subject9"
+  ],
+
+  "overrides": {
+    "9": {
+      "subject_names": [
+        "English",
+        "Hindi",
+        "Maths",
+        "Science",
+        "Social",
+        "Computer",
+        "Art"
+      ]
+    },
+    "10": {
+      "subject_names": [
+        "English",
+        "Hindi",
+        "Maths",
+        "Science",
+        "Social",
+        "Sanskrit",
+        "Computer"
+      ]
+    }
+  }
+}
